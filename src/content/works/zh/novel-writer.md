@@ -9,16 +9,53 @@ role: 独立设计与开发
 duration: 持续迭代
 stack: [Electron, React, TypeScript, SQLite]
 tags: [桌面应用, 写作工具, 本地优先, AI 辅助]
-cover: media/covers/novel-writer.svg
-coverAlt: Novel 随笔封面占位图，纸色底与书页网格线
+cover: media/covers/novel-writer.webp
+coverAlt: Novel 随笔封面，纸色网格底上的三栏写作工作台截图与作品标题
+demo:
+  poster: media/gallery/novel-writer-02-writing.webp
+  video: media/demo/novel-writer-02-writing.mp4
+  note: 一功能一条短片，点开即看入口与效果。
+  clips:
+    - poster: media/gallery/novel-writer-01-bookshelf.webp
+      video: media/gallery/novel-writer-01-bookshelf.mp4
+      note: 书架筛选与排序：点「连载中」「最近更新」，列表即时过滤。
+    - poster: media/gallery/novel-writer-02-writing.webp
+      video: media/gallery/novel-writer-02-writing.mp4
+      note: 从书架「继续写作」进入三栏写作界面。
+    - poster: media/gallery/novel-writer-03-entities.webp
+      video: media/gallery/novel-writer-03-entities.mp4
+      note: 点右栏「要素」卡片，查看角色设定详情。
+    - poster: media/gallery/novel-writer-04-outline.webp
+      video: media/gallery/novel-writer-04-outline.mp4
+      note: 顶部进入大纲工作台，点事件卡看详情。
+    - poster: media/gallery/novel-writer-05-pack.webp
+      video: media/gallery/novel-writer-05-pack.mp4
+      note: 写作页按 Ctrl+Shift+B，打开行囊看境界属性。
+    - poster: media/gallery/novel-writer-06-inspiration.webp
+      video: media/gallery/novel-writer-06-inspiration.mp4
+      note: 顶部打开全局设定中心，跨作品维护设定。
 gallery:
-  - src: media/gallery/novel-writer-a.svg
-    caption: 书架：建书、导入、筛选排序、写作统计与全局灵感库。
-  - src: media/gallery/novel-writer-b.svg
-    caption: 三栏写作界面：左章树、中码字、右大纲/要素/灵感/检索/工具。
-  - src: media/gallery/novel-writer-c.svg
-    caption: AI 与自查：续写、摘要授权、一致性校对与敏感词扫描。
-links: []
+  - src: media/gallery/novel-writer-01-bookshelf.webp
+    caption: 书架筛选与排序
+    video: media/gallery/novel-writer-01-bookshelf.mp4
+  - src: media/gallery/novel-writer-02-writing.webp
+    caption: 三栏写作界面
+    video: media/gallery/novel-writer-02-writing.mp4
+  - src: media/gallery/novel-writer-03-entities.webp
+    caption: 资料卡设定中心
+    video: media/gallery/novel-writer-03-entities.mp4
+  - src: media/gallery/novel-writer-04-outline.webp
+    caption: 大纲工作台
+    video: media/gallery/novel-writer-04-outline.mp4
+  - src: media/gallery/novel-writer-05-pack.webp
+    caption: 行囊与主角设定
+    video: media/gallery/novel-writer-05-pack.mp4
+  - src: media/gallery/novel-writer-06-inspiration.webp
+    caption: 全局设定中心
+    video: media/gallery/novel-writer-06-inspiration.mp4
+links:
+  - label: 下载 Windows 版
+    href: https://github.com/FTHcrazy/Novel/releases/latest/download/Novel.Setup.exe
 draft: false
 ---
 
@@ -110,5 +147,7 @@ Novel 随笔不是只有一个写作框：围绕一部长篇，它把几件常�
 - **AI 用不用你说了算** 没接模型时，自查、起名、检索、备份照样能用；接了模型，凡是会发送内容的操作都先弹确认，明说会把你选定的内容发给第三方模型服务，应用不中转、不存储。
 
 ## 开始用
+
+先拿安装包：**[下载 Windows 版](https://github.com/FTHcrazy/Novel/releases/latest/download/Novel.Setup.exe)**，点一下直接下最新一版（`.exe`，约 100 MB），装上就能用。这条链接不发版本号，以后更新了也还是它。
 
 装上打开，先到书架：点「新建作品」起一本新书，或「导入 TXT / DOCX」把旧稿搬进来。写下第一章，边写边建资料卡；需要 AI 时再接入自己的模型服务，不需要就保持关闭。首次使用可以跟着六步引导走，之后随时按 `F1` 查帮助。记得偶尔备份一次。

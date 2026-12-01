@@ -9,16 +9,53 @@ role: Design and build, solo
 duration: Ongoing
 stack: [Electron, React, TypeScript, SQLite]
 tags: [Desktop app, Writing tool, Local-first, AI-assisted]
-cover: media/covers/novel-writer.svg
-coverAlt: Placeholder cover for Novel Writer, paper background with page grid lines
+cover: media/covers/novel-writer.webp
+coverAlt: Novel Writer cover, a three-panel writing workspace screenshot and title on a gridded paper background
+demo:
+  poster: media/gallery/novel-writer-02-writing.webp
+  video: media/demo/novel-writer-02-writing.mp4
+  note: One short clip per feature — entry and result in each.
+  clips:
+    - poster: media/gallery/novel-writer-01-bookshelf.webp
+      video: media/gallery/novel-writer-01-bookshelf.mp4
+      note: Bookshelf filter and sort — tap Serial and Recent to filter the list instantly.
+    - poster: media/gallery/novel-writer-02-writing.webp
+      video: media/gallery/novel-writer-02-writing.mp4
+      note: Enter the three-panel writing view via Continue Writing on the shelf.
+    - poster: media/gallery/novel-writer-03-entities.webp
+      video: media/gallery/novel-writer-03-entities.mp4
+      note: Open an Entities card in the writing view to read character details.
+    - poster: media/gallery/novel-writer-04-outline.webp
+      video: media/gallery/novel-writer-04-outline.mp4
+      note: Open the outline workbench from the top bar, then click an event card.
+    - poster: media/gallery/novel-writer-05-pack.webp
+      video: media/gallery/novel-writer-05-pack.mp4
+      note: Press Ctrl+Shift+B in the writing view to open the pack and its attributes.
+    - poster: media/gallery/novel-writer-06-inspiration.webp
+      video: media/gallery/novel-writer-06-inspiration.mp4
+      note: Open the global setting centre from the top bar to maintain shared settings.
 gallery:
-  - src: media/gallery/novel-writer-a.svg
-    caption: Bookshelf — create, import, filter, sort, writing stats, and the shared inspiration library.
-  - src: media/gallery/novel-writer-b.svg
-    caption: Three-panel writing — chapter tree left, manuscript centre, five tabs right.
-  - src: media/gallery/novel-writer-c.svg
-    caption: AI and self-checks — continuation, summary consent, consistency and sensitive words.
-links: []
+  - src: media/gallery/novel-writer-01-bookshelf.webp
+    caption: Bookshelf filter and sort
+    video: media/gallery/novel-writer-01-bookshelf.mp4
+  - src: media/gallery/novel-writer-02-writing.webp
+    caption: Three-panel writing view
+    video: media/gallery/novel-writer-02-writing.mp4
+  - src: media/gallery/novel-writer-03-entities.webp
+    caption: Entity centre
+    video: media/gallery/novel-writer-03-entities.mp4
+  - src: media/gallery/novel-writer-04-outline.webp
+    caption: Outline workbench
+    video: media/gallery/novel-writer-04-outline.mp4
+  - src: media/gallery/novel-writer-05-pack.webp
+    caption: Pack and protagonist
+    video: media/gallery/novel-writer-05-pack.mp4
+  - src: media/gallery/novel-writer-06-inspiration.webp
+    caption: Global setting centre
+    video: media/gallery/novel-writer-06-inspiration.mp4
+links:
+  - label: Download for Windows
+    href: https://github.com/FTHcrazy/Novel/releases/latest/download/Novel.Setup.exe
 draft: false
 ---
 
@@ -110,5 +147,7 @@ One path from a blank shelf to a finished book — and the parts of this app mos
 - **AI is your call** Without a model connected, self-checks, name generation, search and backup all work; with one connected, anything that sends text asks first and states plainly that your selected content goes to a third-party model service, with nothing relayed or stored on the way.
 
 ## Getting started
+
+Start with the installer: **[Download for Windows](https://github.com/FTHcrazy/Novel/releases/latest/download/Novel.Setup.exe)** — one click gets the latest build (`.exe`, about 100 MB), ready to run. The link carries no version number, so it keeps working as new builds ship.
 
 Install and open it, then head to the bookshelf: click "New work" to start a book, or "Import TXT / DOCX" to bring an old draft in. Write chapter one and build entity cards as you go. Connect your own model service when you want AI; otherwise leave it off. The six-step walkthrough is there on first run, and `F1` opens help any time. Take a backup now and then.

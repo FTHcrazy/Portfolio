@@ -863,7 +863,33 @@
   color: var(--ink-2);
 }
 
-/* 现场演示 */
+/* 现场演示：一功能一条的短片列表，每条说明固定在其下方 */
+.demo-clips {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(16px, 2.6vw, 30px);
+  margin-bottom: clamp(16px, 2.4vw, 24px);
+}
+
+.demo-clip {
+  margin: 0;
+  min-width: 0;
+}
+
+.demo-clip__caption {
+  display: flex;
+  gap: 10px;
+  margin-top: 9px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.demo-clip__no {
+  color: var(--accent);
+  flex: none;
+}
+
 .demo-media {
   margin-bottom: clamp(16px, 2.4vw, 24px);
 }
@@ -1283,6 +1309,10 @@
   }
 
   .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-clips {
     grid-template-columns: 1fr;
   }
 

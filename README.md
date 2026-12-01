@@ -147,8 +147,9 @@ BASE_PATH=/portfolio/ pnpm build && pnpm preview   # 子路径场景必验
 
 ## 已知限制
 
-- **`og:image` 目前指向 SVG 占位封面**，微信 / 微博 / X 都不解析 SVG，分享卡片会没图。
-  上线前换一张 1200×630 的 png 截图，并改 `BaseLayout.astro` 的 `ogImage` 默认值。
+- **`og:image` 默认指向 `media/covers/novel-writer.webp`**（1600×1000，16:10）。分享卡片
+  平台对 16:10 会自行裁切；若需要精确控制，可另备一张 1200×630 的图并改
+  `BaseLayout.astro` 的 `ogImage` 默认值。
 - **`theme-color` meta 已被移除**。它无法从 CSS 变量取值，写死就必然与 `--paper`
   形成两处同值硬编码，属于永久性漂移源（`AGENTS.md` §7 禁止硬编码颜色），而它只影响
   移动端地址栏着色，收益不抵维护成本。若将来要恢复，必须先把该色值抽成单一常量、

@@ -35,6 +35,19 @@ const works = defineCollection({
         video: z.string().optional(),
         url: z.string().optional(),
         note: z.string().optional(),
+        /**
+         * 多个「一个功能一条」的演示短片。每条自带一句固定说明，
+         * 让「现场演示」区块按功能拆开，而不是把多步混进一条视频。
+         */
+        clips: z
+          .array(
+            z.object({
+              poster: z.string(),
+              video: z.string(),
+              note: z.string(),
+            })
+          )
+          .default([]),
       })
       .optional(),
     gallery: z

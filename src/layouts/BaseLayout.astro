@@ -33,7 +33,7 @@ const {
   lang,
   title,
   description,
-  ogImage = 'media/covers/novel-writer.svg',
+  ogImage = 'media/covers/novel-writer.webp',
   showLangSwitch = true,
   canonicalPath,
 } = Astro.props;
@@ -137,19 +137,58 @@ const faviconHref = assetUrl('favicon.svg');
           }
         }
 
+        /* 同一时刻只允许一个视频在播：任何视频开播前先停掉其余视频，
+           鼠标扫过画廊时不会出现多段画面和说明同时闪动。 */
+        function pauseOthers(except) {
+          Array.prototype.forEach.call(videos, function (other) {
+            if (other !== except) {
+              pauseVideo(other);
+            }
+          });
+        }
+
+        /* 鼠标扫过画廊时先等一小会儿再播，避免相邻视频疯狂启停；
+           只有真正停留才触发播放。 */
+        function schedulePlay(video) {
+          if (reduceMotion.matches) {
+            return;
+          }
+          if (video._hoverTimer) clearTimeout(video._hoverTimer);
+          video._hoverTimer = setTimeout(function () {
+            video._hoverTimer = null;
+            pauseOthers(video);
+            playVideo(video);
+          }, 220);
+        }
+
+        function cancelPlay(video) {
+          if (video._hoverTimer) {
+            clearTimeout(video._hoverTimer);
+            video._hoverTimer = null;
+          }
+          pauseVideo(video);
+        }
+
         var videos = document.querySelectorAll('video[data-hover-play]');
-        Array.prototype.forEach.call(videos, function (video) {
-          video.addEventListener('pointerenter', function () {
-            playVideo(video);
+        /* 监听媒体框而不是 video 本身：画廊的放大按钮覆盖在视频之上，
+           直接监听 video 会被按钮挡住而收不到指针事件。 */
+        var frames = document.querySelectorAll('.media-frame[data-mode="video"]');
+        Array.prototype.forEach.call(frames, function (frame) {
+          var video = frame.querySelector('video[data-hover-play]');
+          if (!video) {
+            return;
+          }
+          frame.addEventListener('pointerenter', function () {
+            schedulePlay(video);
           });
-          video.addEventListener('pointerleave', function () {
-            pauseVideo(video);
+          frame.addEventListener('pointerleave', function () {
+            cancelPlay(video);
           });
-          video.addEventListener('focusin', function () {
-            playVideo(video);
+          frame.addEventListener('focusin', function () {
+            schedulePlay(video);
           });
-          video.addEventListener('focusout', function () {
-            pauseVideo(video);
+          frame.addEventListener('focusout', function () {
+            cancelPlay(video);
           });
         });
 

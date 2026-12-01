@@ -33,3 +33,4 @@ Thumbs.db
 
 # QA 取证目录（QA 所有，不提交）
 .qa/
+.workbuddy/
