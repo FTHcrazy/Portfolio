@@ -29,10 +29,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # 不写 version 输入：版本号的唯一事实源是 package.json 的 packageManager 字段，
+      # 两处都写会触发 action-setup 的「Multiple versions of pnpm specified」直接失败。
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
-        with:
-          version: 9
 
       - name: Setup Node
         uses: actions/setup-node@v4
