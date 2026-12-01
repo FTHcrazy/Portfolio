@@ -1,8 +1,10 @@
 name: Deploy to GitHub Pages
 
 on:
+  # 本仓库的默认分支是 master（GitHub 建仓时的默认值），main 保留给将来改名的情况。
+  # 两个都监听：改分支名不会让部署静默失效 —— 那是最难发现的一类事故。
   push:
-    branches: [main]
+    branches: [master, main]
   workflow_dispatch:
 
 # GitHub Pages 官方推荐的权限组合
@@ -22,6 +24,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      # 首次部署时仓库还没开 Pages，deploy-pages 会以「Get Pages site failed」直接失败。
+      # enablement: true 让工作流自己用 pages: write 权限把 Pages 建成「GitHub Actions」
+      # 来源；已开启时是无副作用的空操作。
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
