@@ -72,13 +72,13 @@ export const profile: ProfileData = {
         '方铁汉的作品集：7 年前端开发经验，React、Vue、TypeScript 与 Electron 桌面端，做过多进程通信、窗口管理与性能优化。',
       tagline: '我做前端。把复杂的业务做进稳定的界面，桌面端和移动端都做。',
       location: '杭州',
-      status: '7 年前端开发经验 · 求职方向：前端开发',
+      status: '7 年前端开发经验 · 求职方向：前端为主，客户端亦可',
       shortBio: [
         '7 年前端开发经验，做过 React、Vue、TypeScript 项目，也在 Electron 桌面端待了很多年：多进程通信、窗口管理、性能优化、自动更新都亲手做过。',
         '参与过音视频、IM、会议系统，也做过移动端 H5、小程序与 Hybrid App。习惯把重复的东西沉淀成组件库和规范，让后面的交付更稳。',
       ],
       bio: [
-        '我叫方铁汉，做前端开发，7 年经验。从 React、Vue 到 TypeScript，从 Web 到 Electron 桌面端，项目落地这件事我一直在一线。',
+        '我叫方铁汉，做前端开发，7 年经验。从 React、Vue 到 TypeScript，从 Web 到 Electron 桌面端，也用 React + Ionic 在壹向做过移动点餐与门店经营应用，项目落地这件事我一直在一线。',
         '在桌面端，我做过智能客服机器人客户端和 welink 企业办公客户端：搭过多窗口通信架构与窗口池，把客户端安装包体积压掉约一半，也处理过多屏、多 DPI 下的布局错乱。IPC 通信、Node FFI 对接 C++、插件化与升级模块都实际做过。',
         '业务上覆盖点餐 POS、小程序、会员与权限系统、客服营销后台，以及音视频与会议场景。我习惯把重复的部分收成组件库与规范，配合 Git / CI-CD 把交付做得稳一点。技术栈之外，我也在用 AI 辅助写代码，关注 AI 工作流。',
       ],
@@ -104,14 +104,14 @@ export const profile: ProfileData = {
         },
         {
           period: '2022.03 — 2024.06',
-          title: '前端开发工程师',
+          title: 'Electron 客户端开发工程师',
           org: '上海乐言科技股份有限公司',
           description:
             '独立负责智能客服机器人 Electron 客户端的研发与维护，搭建多窗口通信架构与窗口池；客户端安装包体积下降约 50%，并持续优化消息列表与会议弹幕列表的体验。',
         },
         {
           period: '2021.03 — 2022.03',
-          title: '前端开发工程师',
+          title: 'Electron 客户端开发工程师',
           org: '杭州中软',
           description:
             '参与 welink 企业办公 PC 客户端开发，负责登录、反馈、设置、隐私等模块及 Electron IPC 通信与公共能力支持；用 Node FFI 对接 C++ 模块，修复多屏切换时的布局错乱。',
@@ -138,13 +138,13 @@ export const profile: ProfileData = {
         'Portfolio of Fang Tiehan, a frontend engineer with 7 years of experience in React, Vue, TypeScript and Electron desktop apps, including IPC, window management and performance tuning.',
       tagline: 'I build frontends. Complex business logic into stable interfaces — desktop and mobile.',
       location: 'Hangzhou, CN',
-      status: '7 years in frontend · Electron desktop and web',
+      status: '7 years in frontend · Open to frontend (primary) and client-side roles',
       shortBio: [
         'Seven years in frontend: React, Vue and TypeScript projects, plus many years on Electron desktop apps — IPC, window management, performance tuning and auto-update all hands-on.',
         'I have worked on audio/video, IM and meeting systems, as well as mobile H5, mini programs and hybrid apps. I like turning repeated work into component libraries and conventions so delivery stays steady.',
       ],
       bio: [
-        'I am Fang Tiehan, a frontend engineer with seven years of experience. From React, Vue and TypeScript to web and Electron desktop apps, I have stayed close to shipping.',
+        'I am Fang Tiehan, a frontend engineer with seven years of experience. From React, Vue and TypeScript to web, Electron desktop apps, and the React + Ionic mobile ordering apps I built at Yixiang, I have stayed close to shipping.',
         'On the desktop side I built an AI customer-service robot client and the welink enterprise PC client: a multi-window messaging architecture with a window pool, and a roughly 50% cut in installer size. I also fixed layout breakage across monitors and DPI settings, and worked hands-on with IPC, Node FFI to C++, plugin architecture and updaters.',
         'The business side spans POS ordering, mini programs, membership and permissions, support-marketing dashboards, and audio/video and meeting scenarios. I tend to fold repetition into component libraries and conventions, and lean on Git and CI/CD to keep delivery predictable. I also use AI-assisted coding and follow AI workflows.',
       ],
@@ -173,14 +173,14 @@ export const profile: ProfileData = {
         },
         {
           period: '2022.03 — 2024.06',
-          title: 'Frontend Engineer',
+          title: 'Electron Client Engineer',
           org: 'Shanghai Leyan Technology',
           description:
             'Owned the Electron client for an AI customer-service robot, building a multi-window IPC architecture and window pool. Cut installer size by about 50% and improved message-list and meeting-danmaku performance.',
         },
         {
           period: '2021.03 — 2022.03',
-          title: 'Frontend Engineer',
+          title: 'Electron Client Engineer',
           org: 'Hangzhou Zhongruan',
           description:
             'Worked on the welink enterprise PC client: login, feedback, settings and privacy modules, plus Electron IPC and shared capabilities. Bridged C++ modules through Node FFI and fixed layout breakage across multi-monitor setups.',
